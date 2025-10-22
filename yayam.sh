@@ -1,2 +1,2 @@
 #!/bin/bash
-curl google.com
+sudo apt install apache 
